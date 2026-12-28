@@ -2,7 +2,7 @@
   "apps": [
     {
       "id": "money",
-      "version": "1.1.0",
+      "version": "1.0",
       "download": "https://github.com/Cyberkillert/appstore/releases/download/1.0/app-release.apk",
       "whatsNew": "What changed in this update.",
       "size": "9.5 MB",
